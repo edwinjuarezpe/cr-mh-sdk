@@ -188,6 +188,32 @@ $client = Mh::clientWithPassword($settings, $store);
   [https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/frmAnexosyEstructuras.aspx](https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/frmAnexosyEstructuras.aspx)
 
 
+## 🚀 API REST de Facturación Electrónica – Costa Rica
+
+Además de este SDK, dispongo de una
+**API REST de Facturación Electrónica para Costa Rica**,
+desarrollada en **Laravel 12**, con arquitectura multiempresa
+y compatible con la versión **4.4 de comprobantes electrónicos**
+del Ministerio de Hacienda.
+
+Esta solución está orientada a empresas de desarrollo de
+software, sistemas ERP, POS y aplicaciones empresariales
+que necesitan integrar facturación electrónica sin
+desarrollar toda la infraestructura desde cero.
+
+La API permite gestionar la generación de comprobantes
+electrónicos, firma digital, envío y consulta de estados
+ante el Ministerio de Hacienda, mediante una interfaz REST
+independiente del lenguaje de programación utilizado.
+
+Para consultas, demostraciones, licenciamiento
+o implementación, puedes contactarme a través de:
+
+* 🌐 [Sitio web](https://www.edwin-juarez.com)
+* 💼 [LinkedIn](https://linkedin.com/in/edwin-juarez-c-7018681b9)
+
+---
+
 ## Licencia
 [MIT](https://opensource.org/license/mit)
 
