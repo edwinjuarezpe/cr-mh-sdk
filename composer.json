@@ -18,6 +18,7 @@
         "php": "^8.1",
         "ext-dom": "*",
         "ext-libxml": "*",
-        "ext-openssl": "*"
+        "ext-openssl": "*",
+        "ext-curl": "*"
     }
 }
